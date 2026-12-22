@@ -139,8 +139,10 @@
     if (zh) { zh.style.cursor='pointer'; zh.onclick=function(){ window.location='/zh/the-apartments-2/'; }; }
     if (en) { en.style.cursor='default'; }
     // Update the visible label to reflect current language (EN)
-    var lbl = document.querySelector('[data-testid="languages-dropdown-option-text"]');
+    var lbl = document.querySelector('[data-testid="languages-dropdown-handle-container"] [data-testid="languages-dropdown-option-text"]');
     if (lbl) lbl.textContent = 'EN';
+    var zhOpt = document.querySelector('[data-testid="dropdown-option-zh"] [data-testid="languages-dropdown-option-text"]');
+    if (zhOpt) zhOpt.textContent = '中文';
   }
   if (document.readyState!=='loading') wire(); else document.addEventListener('DOMContentLoaded', wire);
 })();
