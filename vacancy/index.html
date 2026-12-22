@@ -160,7 +160,13 @@
   }
   if (document.readyState!=='loading') wire(); else document.addEventListener('DOMContentLoaded', wire);
 })();
-</script></head>
+</script><style>
+/* Page background image scales with the browser window (all pages) */
+[id^="pageBackground_"] { width: 100vw !important; height: 100vh !important; }
+[id^="bgLayers_pageBackground_"], [id^="pageBackground_"] > div { width: 100% !important; height: 100% !important; }
+[id^="img_pageBackground_"] { width: 100% !important; height: 100% !important; }
+[id^="img_pageBackground_"] img { width: 100% !important; height: 100% !important; object-fit: cover !important; }
+</style></head>
 <body class="">
 
 <link rel="modulepreload" crossorigin="" href="https://fpnjvu-c5ea78abc3cf09b1-danielad37.wix-host.com/_wix_b7f9eedd-embedded-scripts/setupContext-DcZmzUDt.js">

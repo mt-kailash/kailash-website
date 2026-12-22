@@ -184,11 +184,11 @@
 })();
 </script>
 <style>
-/* Fountain hero background scales with the browser window */
-#pageBackground_c1grn { width: 100vw !important; height: 100vh !important; }
-#bgLayers_pageBackground_c1grn, #pageBackground_c1grn > div { width: 100% !important; height: 100% !important; }
-#img_pageBackground_c1grn { width: 100% !important; height: 100% !important; }
-#img_pageBackground_c1grn img { width: 100% !important; height: 100% !important; object-fit: cover !important; }
+/* Page background image scales with the browser window (all pages) */
+[id^="pageBackground_"] { width: 100vw !important; height: 100vh !important; }
+[id^="bgLayers_pageBackground_"], [id^="pageBackground_"] > div { width: 100% !important; height: 100% !important; }
+[id^="img_pageBackground_"] { width: 100% !important; height: 100% !important; }
+[id^="img_pageBackground_"] img { width: 100% !important; height: 100% !important; object-fit: cover !important; }
 </style></head>
 <body class="">
 
