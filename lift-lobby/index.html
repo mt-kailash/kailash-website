@@ -134,7 +134,20 @@
 }#c1w9b{left:0;margin-left:0;width:100%;min-width:0;}#masterPage{--pinned-layers-in-page:0;}[data-mesh-id=Containerc1w9binlineContent]{height:auto;width:100%;}[data-mesh-id=Containerc1w9binlineContent-gridContainer]{position:static;display:grid;height:auto;width:100%;min-height:40px;grid-template-rows:1fr;grid-template-columns:100%;padding-bottom:0px;box-sizing:border-box;}[data-mesh-id=Containerc1w9binlineContent-gridContainer] > [id="comp-lxzzq8f46"], [data-mesh-id=Containerc1w9binlineContent-gridContainer] > interact-element > [id="comp-lxzzq8f46"]{position:relative;margin:0px 0px 0 calc((100% - 980px) * 0.5);left:0px;grid-area:1 / 1 / 2 / 2;justify-self:start;align-self:start;}#comp-lxzzq8f46{left:0;margin-left:0;width:100%;min-width:0;}[data-mesh-id=comp-lxzzq8f46inlineContent]{height:auto;width:100%;}[data-mesh-id=comp-lxzzq8f46inlineContent-gridContainer]{position:static;display:grid;height:auto;width:100%;min-height:auto;grid-template-rows:1fr;grid-template-columns:100%;}[data-mesh-id=comp-lxzzq8f46inlineContent-gridContainer] > [id="icnemnvn"], [data-mesh-id=comp-lxzzq8f46inlineContent-gridContainer] > interact-element > [id="icnemnvn"]{position:relative;margin:202px 0px 0px calc((100% - 980px) * 0.5);left:574px;grid-area:1 / 1 / 2 / 2;justify-self:start;align-self:start;}#icnemnvn{--brw:0px;--brd:var(--color_37);--bg:26,22,15;--rd:0px;--shd:none;--gradient:none;--alpha-bg:0.5;--alpha-brd:1;--boxShadowToggleOn-shd:none;--bg-gradient:none;}#icnemnvn{width:212px;}[data-mesh-id=icnemnvninlineContent]{height:auto;width:212px;}[data-mesh-id=icnemnvninlineContent-gridContainer]{position:static;display:grid;height:auto;width:100%;min-height:auto;grid-template-rows:min-content 1fr;grid-template-columns:100%;}[data-mesh-id=icnemnvninlineContent-gridContainer] > [id="icluuc3d"], [data-mesh-id=icnemnvninlineContent-gridContainer] > interact-element > [id="icluuc3d"]{position:relative;margin:8px 0px 18px 0;left:13px;grid-area:1 / 1 / 2 / 2;justify-self:start;align-self:start;}[data-mesh-id=icnemnvninlineContent-gridContainer] > [id="iclphm6b_0"], [data-mesh-id=icnemnvninlineContent-gridContainer] > interact-element > [id="iclphm6b_0"]{position:relative;margin:0px 0px 14px 0;left:13px;grid-area:2 / 1 / 3 / 2;justify-self:start;align-self:start;}@media (prefers-reduced-motion: no-preference) {#icluuc3d:not([data-motion-enter="done"]){animation:motion-fadeIn 1200ms 1ms cubic-bezier(0.445, 0.05, 0.55, 0.95) backwards 1 paused;animation-composition:replace;}}#icluuc3d{width:199px;height:auto;}#iclphm6b_0{--txth:var(--color_5);--trans:color 0.4s ease 0s;--fnt:normal normal normal 20px/1.4em din-next-w01-light,sans-serif;--txt:255,144,0;--txtd:255,255,255;--alpha-txtd:1;--alpha-txt:1;--alpha-txth:1;}#iclphm6b_0{width:201px;height:30px;}</style>
 <style id="compCssMappers_c1w9b">#c1w9b{width:auto;min-height:40px;}#pageBackground_c1w9b{--bg-position:fixed;--fill-layer-image-opacity:1;--fill-layer-background-overlay-color:transparent;--fill-layer-background-overlay-position:absolute;--bg-overlay-color:rgb(26, 22, 15);--bg-gradient:none;}#comp-lxzzq8f46{--bg-overlay-color:transparent;--bg-gradient:none;min-width:980px;}#icnemnvn{--shc-mutated-brightness:13,11,8;}#icluuc3d{--text-direction:var(--wix-opt-in-direction);}#iclphm6b_0{--margin-start:0px;--fnt:normal normal normal 20px/1.4em din-next-w01-light,sans-serif;direction:var(--wix-opt-in-direction, ltr);--label-align:start;--label-text-align:left;}</style>
   
-</head>
+<script>
+(function(){
+  function wire(){
+    var zh = document.querySelector('[data-testid="dropdown-option-zh"]');
+    var en = document.querySelector('[data-testid="dropdown-option-en"]');
+    if (zh) { zh.style.cursor='pointer'; zh.onclick=function(){ window.location='/zh/lift-lobby/'; }; }
+    if (en) { en.style.cursor='default'; }
+    // Update the visible label to reflect current language (EN)
+    var lbl = document.querySelector('[data-testid="languages-dropdown-option-text"]');
+    if (lbl) lbl.textContent = 'EN';
+  }
+  if (document.readyState!=='loading') wire(); else document.addEventListener('DOMContentLoaded', wire);
+})();
+</script></head>
 <body class="">
 
 <link rel="modulepreload" crossorigin="" href="https://fpnjvu-c5ea78abc3cf09b1-danielad37.wix-host.com/_wix_b7f9eedd-embedded-scripts/setupContext-DcZmzUDt.js">
