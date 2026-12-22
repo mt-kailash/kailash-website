@@ -183,7 +183,13 @@
   if (document.readyState!=='loading') wire(); else document.addEventListener('DOMContentLoaded', wire);
 })();
 </script>
-</head>
+<style>
+/* Fountain hero background scales with the browser window */
+#pageBackground_c1grn { width: 100vw !important; height: 100vh !important; }
+#bgLayers_pageBackground_c1grn, #pageBackground_c1grn > div { width: 100% !important; height: 100% !important; }
+#img_pageBackground_c1grn { width: 100% !important; height: 100% !important; }
+#img_pageBackground_c1grn img { width: 100% !important; height: 100% !important; object-fit: cover !important; }
+</style></head>
 <body class="">
 
 <link rel="modulepreload" crossorigin="" href="https://fpnjvu-c5ea78abc3cf09b1-danielad37.wix-host.com/_wix_b7f9eedd-embedded-scripts/setupContext-DcZmzUDt.js">
