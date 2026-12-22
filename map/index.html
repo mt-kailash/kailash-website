@@ -129,12 +129,29 @@
 <script>
 (function(){
   function wire(){
+    var handle = document.querySelector('[data-testid="languages-dropdown-handle"]');
+    var container = document.querySelector('[data-testid="languages-dropdown-handle-container"]');
+    var menu = document.querySelector('[id$="-dropdown-menu"][role="menu"]');
     var zh = document.querySelector('[data-testid="dropdown-option-zh"]');
     var en = document.querySelector('[data-testid="dropdown-option-en"]');
+    if (!handle || !container || !menu) return;
+    // Open/close the dropdown by toggling Wix's own open-state class (FDTMKK),
+    // which its CSS uses to show the menu (.drWYz5:not(.FDTMKK) .vDrjru {display:none}).
+    function setOpen(open){
+      container.classList.toggle('FDTMKK', open);
+      handle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    }
+    function isOpen(){ return container.classList.contains('FDTMKK'); }
+    handle.style.cursor = 'pointer';
+    handle.onclick = function(e){ e.preventDefault(); e.stopPropagation(); setOpen(!isOpen()); };
+    // Close when clicking anywhere else
+    document.addEventListener('click', function(){ if (isOpen()) setOpen(false); });
+    menu.addEventListener('click', function(e){ e.stopPropagation(); });
+    // Option navigation: EN page -> ZH goes to the Chinese version; EN is current.
     if (zh) { zh.style.cursor='pointer'; zh.onclick=function(){ window.location='/zh/map/'; }; }
     if (en) { en.style.cursor='default'; }
-    // Update the visible label to reflect current language (EN)
-    var lbl = document.querySelector('[data-testid="languages-dropdown-handle-container"] [data-testid="languages-dropdown-option-text"]');
+    // Visible label reflects current language (EN)
+    var lbl = container.querySelector('[data-testid="languages-dropdown-option-text"]');
     if (lbl) lbl.textContent = 'EN';
   }
   if (document.readyState!=='loading') wire(); else document.addEventListener('DOMContentLoaded', wire);

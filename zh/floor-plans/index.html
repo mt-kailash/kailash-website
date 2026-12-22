@@ -161,8 +161,21 @@
 <script>
 (function(){
   function wire(){
+    var handle = document.querySelector('[data-testid="languages-dropdown-handle"]');
+    var container = document.querySelector('[data-testid="languages-dropdown-handle-container"]');
+    var menu = document.querySelector('[id$="-dropdown-menu"][role="menu"]');
     var en = document.querySelector('[data-testid="dropdown-option-en"]');
     var zh = document.querySelector('[data-testid="dropdown-option-zh"]');
+    if (!handle || !container || !menu) return;
+    function setOpen(open){
+      container.classList.toggle('FDTMKK', open);
+      handle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    }
+    function isOpen(){ return container.classList.contains('FDTMKK'); }
+    handle.style.cursor = 'pointer';
+    handle.onclick = function(e){ e.preventDefault(); e.stopPropagation(); setOpen(!isOpen()); };
+    document.addEventListener('click', function(){ if (isOpen()) setOpen(false); });
+    menu.addEventListener('click', function(e){ e.stopPropagation(); });
     if (en) { en.style.cursor='pointer'; en.onclick=function(){ window.location='/floor-plans/'; }; }
     if (zh) { zh.style.cursor='default'; }
   }
