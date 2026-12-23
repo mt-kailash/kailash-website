@@ -202,10 +202,13 @@
 [id^="img_pageBackground_"] { width: 100% !important; height: 100% !important; }
 [id^="img_pageBackground_"] img { width: 100% !important; height: 100% !important; object-fit: cover !important; }
 </style><style>
-/* Concierge: centre text block and NEXT button on the right white wall */
+/* Concierge: text block and NEXT button on the right white wall.
+   Nudged a little left of dead-centre (user feedback: too far right), with a
+   max() floor keeping a minimum clearance from the carved wood panel's right
+   edge (~75% of window width) on smaller windows. */
 #iclu5o0l, #iclome4l { margin-left: 0 !important; }
-#iclu5o0l { left: calc(87.9vw - 150px) !important; }
-#iclome4l { left: calc(87.9vw - 100px) !important; }
+#iclu5o0l { left: max(calc(86.4vw - 150px), calc(75vw + 35px)) !important; }
+#iclome4l { left: max(calc(86.4vw - 100px), calc(75vw + 85px)) !important; }
 </style></head>
 <body class="">
 
