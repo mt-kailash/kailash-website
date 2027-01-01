@@ -194,8 +194,22 @@
 [id^="img_pageBackground_"] { width: 100% !important; height: 100% !important; }
 [id^="img_pageBackground_"] img { width: 100% !important; height: 100% !important; object-fit: cover !important; }
 </style><style>
-@media (min-height: 900px) {
+@media (max-aspect-ratio: 3/5) {
   [id^="img_pageBackground_"] img { object-position: 50% 50% !important; }
+}
+</style><style>
+@media (max-aspect-ratio: 3/5) {
+  /* centre each component on the 980px canvas regardless of its width */
+  [id="iclmotec"], [id="iclmote8"], [id="iclm5hug_0"], [id="iclmsa2c"] {
+    left: 50% !important;
+    transform: translateX(-50%);
+  }
+  /* Type B moves below Type A's text (grid rows 3 and 4) */
+  [id="iclmote8"] { grid-area: 3 / 1 / 4 / 2 !important; }
+  [id="iclmsa2c"] { grid-area: 4 / 1 / 5 / 2 !important; }
+  /* enlarge both plans 2x (476x347 -> 952x694; srcset has a 2x hi-res variant) */
+  [id="iclmotec"], [id="iclmote8"] { width: 952px !important; height: 694px !important; }
+  [id="iclmotec"] img, [id="iclmote8"] img { width: 100% !important; height: 100% !important; }
 }
 </style></head>
 <body class="">
